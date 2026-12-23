@@ -1,0 +1,48 @@
+#mat35{width:min(1050px,97vw);max-width:97vw;max-height:95dvh;padding:0;border:1px solid #d3e1ee;border-radius:14px;color:#183449;font:16px/1.45 system-ui,"Microsoft YaHei",sans-serif;overflow:hidden}
+#mat35[open]{display:flex;flex-direction:column}
+#mat35 [hidden]{display:none!important}
+#mat35::backdrop{background:#0b21396b}
+#mat35 button,#mat35 select,#mat35 input,#mat35 textarea,.matLink{font:500 14px/1.45 system-ui,sans-serif;border-radius:6px;padding:7px 10px;max-width:100%;min-width:0}
+#mat35 input:not([type=checkbox]),#mat35 textarea{background:white;color:#17334e;width:100%;border:1px solid #ccd9e4}
+#mat35 input[readonly]{background:#f3f6f9}
+#mat35 input[type=checkbox]{width:16px;height:16px;flex:none;accent-color:#1265b7}
+#mat35 p,#mat35 small,#service35,#status35,#target35{font-size:14px;color:#496579;margin:4px 0;line-height:1.5;overflow-wrap:anywhere}
+#mat35 h2{font-size:19px;margin:0}
+.mtHead,.mtFoot,.mtTitle,.mtRun,.mtTools,.mtFilter,#drop35{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.mtHead,.mtFoot,.mtTitle{justify-content:space-between}
+.mtHead,.mtFoot{padding:13px 20px;background:#fff}
+.mtGrid{display:grid;grid-template-columns:31% 1fr;border-block:1px solid #d8e3ed;min-height:0;overflow:auto}
+#mat35 aside{padding:16px 12px;background:#f5f8fb;display:flex;flex-direction:column;gap:9px;min-width:0;min-height:0;border-right:1px solid #d8e3ed}
+.mtFilter input{flex:1}
+#list35{overflow-y:auto;min-height:120px;flex:1}
+#list35 div{display:flex;align-items:center;border:1px solid transparent;border-bottom-color:#e0e8ef;padding:4px;gap:6px}
+#list35 button{flex:1;border:0;box-shadow:none;text-align:left;background:transparent;white-space:normal;padding:5px;overflow-wrap:anywhere}
+#list35 span{color:#18776a;font-size:12px;float:right}
+#list35 small{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#list35 .active35{background:#e5f1ff;border-color:#72a9db;border-radius:7px}
+.mtMain{padding:18px 22px;overflow:auto;min-width:0}
+.mtTitle strong{font-size:18px}
+#drop35{background:#f6faff;border:1px dashed #9cb7cc;border-radius:8px;padding:16px;margin:13px 0;justify-content:center;text-align:center}
+#drop35 .mtTools{justify-content:center}
+#drop35 img{height:125px;max-width:46%;object-fit:contain}
+#mat35 .mtNote{margin:8px 0;font-size:13px}
+.mtFields{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:15px 0 10px}
+.mtFields label{font-size:14px;font-weight:600;display:block}
+.mtFields input{display:block;margin-top:5px}
+#mat35 .mtTools button,#links35 button,.matLink{padding:4px 8px;color:#125a9c;font-size:13px}
+.matLink{display:block;margin:5px 0;max-width:100%;white-space:normal;overflow-wrap:anywhere}
+#mat35 summary{font-size:14px;color:#1564ab;cursor:pointer}
+#mat35 textarea{display:block;margin:6px 0;min-height:84px}
+#status35{flex:1;min-width:125px}
+#mat35 #remove35{color:#a03b2d}
+#src35{display:block;padding-top:6px}
+@media(max-width:740px){.mtGrid{display:block}.mtHead,.mtFoot,.mtMain,#mat35 aside{padding:10px 12px}#list35{height:110px;flex:none;min-height:70px}#mat35 aside{gap:5px}.mtMain{overflow:visible}.mtFields{grid-template-columns:1fr}#mat35 .mtHead button,#mat35 .mtFoot button{padding:6px}.mtHead h2{font-size:16px}#mat35 input:not([type=checkbox]){font-size:16px}#mat35{max-height:98dvh}#drop35 img{max-width:100%}}
+
+.task36{background:#f2f8ff;padding:10px 20px;border-top:1px solid #dbe8f5}
+#mat35 .task36 small{display:inline-block;margin:4px 8px 0 0;font-size:13px}
+.task36 b{font-size:15px;margin-right:5px}
+#mat35 .task36 #syncTask35{background:#1262be;color:white;border:1px solid #1262be}
+#mat35 #match35{color:#116c62;background:#edf9f7;padding:4px 10px;border-color:#a6d6ce;margin:0 0 8px}
+#mat35 #list35 span.review36{color:#a45106}
+@media(max-width:740px),(max-height:600px){#mat35[open]{overflow:auto}#mat35 .mtGrid{overflow:visible;min-height:auto}#mat35 .task36{padding:8px 12px}#mat35 .mtFoot{position:sticky;bottom:0;z-index:1;border-top:1px solid #dde5eb}}
+@media(max-height:600px) and (min-width:741px){#mat35 .mtGrid{height:480px;flex:none}}

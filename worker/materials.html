@@ -1,0 +1,28 @@
+<dialog id="mat35" aria-labelledby="heading35">
+<div class="mtHead"><div><h2 id="heading35">物项与材质</h2><small id="stats35"></small></div>
+<div><button id="export35">导出材质表</button> <button id="close35" aria-label="关闭物项与材质">关闭</button></div></div>
+<div class="task36"><div class="mtTools"><b>ChatGPT 批量识别</b><button id="syncTask35">同步待识别清单</button><button hidden id="copyTask35">复制识别指令</button><button id="fetchTask35">获取识别结果</button><button hidden id="stopTask35">取消同步</button></div>
+<small id="batchInfo35"></small><small>在 ChatGPT 中选择排柜插件，粘贴指令并附图，注明每张图的箱号。回到这里核对草稿。</small></div>
+<div class="mtGrid">
+<aside><div class="mtFilter"><input type="search" id="find35" placeholder="搜索箱号、品名或材质" aria-label="查找箱子"><select id="filter35" aria-label="记录状态"><option value="">全部</option><option value="empty">未填写</option><option id="showDraft35" value="review">待确认</option><option value="saved">已确认</option></select></div>
+<div class="mtTools"><button id="similar35">勾选同品同规格</button><button id="single35">只选当前箱</button></div>
+<div id="list35"></div></aside>
+<div class="mtMain">
+<div class="mtTitle"><strong id="box35"></strong><span id="target35"></span></div>
+<p id="context35"></p>
+<div id="drop35">
+<img id="preview35" hidden alt="当前图片，仅供本次核对">
+<div><div class="mtTools"><button id="photo35">选择图片</button><button id="shot35">拍照</button><button id="embed35" hidden>使用箱单图片</button></div>
+<p id="info35">可拖入照片、施工图，或按 Ctrl+V 粘贴截图</p>
+<div id="links35" hidden><button id="local35">下载原图到本机</button> <button id="discard35">移除图片</button></div>
+<input type="file" accept="image/*" hidden id="file35"><input type="file" accept="image/*" capture="environment" hidden id="camera35"></div>
+</div>
+<div class="mtRun"><button id="read35" class="primary" disabled>API 单图识别</button><span id="service35"></span></div>
+<p class="mtNote">排柜系统不保存图片。直接发到 ChatGPT 的图片按聊天文件规则保留。拍照或粘贴后如需留底，请先下载原图。</p>
+<details id="assist35"><summary>手动粘贴 ChatGPT 结果</summary><p>复制提示词，在 ChatGPT 中附上图片，粘贴返回的三行文字。</p><button id="prompt35">复制提示词</button><textarea id="paste35" placeholder="物项：展示柜&#10;材质：玻璃、金属&#10;待核：柜体基材" aria-label="外部识别结果"></textarea><button id="parse35">填入下方</button></details>
+<div class="mtFields"><label>箱内物项<input id="item35" maxlength="100" placeholder="例如：玻璃门、层板"></label><label>材质名称<input id="materials35" maxlength="180" placeholder="多种材质用顿号分隔"></label>
+<label>待核实内容<input id="doubt35" maxlength="180" placeholder="可选，例如：透明件材质待核实"></label><label>原始文件名<input id="filename35" maxlength="300" placeholder="选择图片后自动记录" readonly></label></div>
+<button id="match35" hidden></button><div class="mtTools" id="tags35"></div><small id="src35"></small>
+</div></div>
+<div class="mtFoot"><span id="status35" role="status"></span><div><button id="remove35">删除记录</button> <button class="primary" id="save35">确认保存</button></div></div>
+</dialog>
